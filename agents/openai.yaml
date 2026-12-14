@@ -1,0 +1,4 @@
+interface:
+  display_name: "魔塔怪物绘制"
+  short_description: "用文字或参考图绘制魔塔风格双帧像素怪物，导出 Aseprite 源文件和透明图集"
+  default_prompt: "用 $mota-monsters 按我的文字或图片参考绘制魔塔怪物，并导出双帧动画、透明图集和分层源文件。"

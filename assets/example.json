@@ -1,0 +1,94 @@
+{
+  "ms": 300,
+  "sprites": [
+    {
+      "name": "01-铃铛飞猫",
+      "layers": [
+        {
+          "name": "靛蓝双翼",
+          "parts": [
+            {
+              "axis": 16, "y": 3, "frame": 1,
+              "rows": [
+                "B...............",
+                "BD..............",
+                "BFB.............",
+                "BHFB............",
+                "BDFDB...........",
+                "BFDFDB..........",
+                "BHFDFDB.........",
+                "BDFFDFDB........",
+                "BDDDDDDFB.......",
+                "BFFDBDDDFB......",
+                "BDFDBDDDFB.....",
+                "BDFDBDDFB.....",
+                "BDBBDDFB.....",
+                "B.BDDDB.....",
+                "B.BDB......",
+                "B.B......."
+              ]
+            },
+            {
+              "axis": 16, "y": 10, "frame": 2,
+              "rows": [
+                "BBBB...........",
+                "BDFFFBB.........",
+                "BFHHFFDBB.......",
+                "BBFDDFDDFB......",
+                "BFDDBDFB......",
+                "BFFDBDDFB......",
+                "BDFDBDDFB......",
+                "BBDBDDFB......",
+                "BDBDDFB......",
+                "B.BDDB......",
+                "BDB......",
+                "BB......",
+                "B......"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "身体和足爪",
+          "axis": 16, "y": 14, "shift": [0, 1],
+          "rows": [
+            "vvvvvv","vllllll","vlLLlll","vlLLllL","vllLLLi",
+            "vllLLii","vlllliw","vllliww","vllliww","vllliww",
+            "vlllili","vlllvl","vlllv.","vlLLv.","vLLv..","vvv..."
+          ]
+        },
+        {
+          "name": "红领和金铃",
+          "axis": 16, "y": 16, "shift": [0, 1],
+          "rows": ["prrrrp","pprrrr","paaa","agy","ayg","agk","aa"]
+        },
+        {
+          "name": "耳朵和面孔",
+          "axis": 16, "y": 1, "shift": [0, 1],
+          "rows": [
+            "v.......","vlv.....","vLlv....","vLrlvvvv",
+            "vlRRlLLll","vlrlllLLL","vlLLlllll","vlLLlllll",
+            "vllvvvlll","vllkgklll","vllkykllL","vLLkkkLLL",
+            "vllLwwwwr","vlllLwwkw","vllllww","vvvvv"
+          ]
+        },
+        {
+          "name": "瞳光和鬓毛",
+          "parts": [
+            {"x": 10, "y": 10, "shift": [0,1], "rows": ["w........w"]},
+            {"axis": 16, "y": 13, "shift": [0,1], "rows": ["Lllv......","vlL......."]},
+            {"axis": 16, "y": 11, "frame": 2, "rows": ["kggk..","kyyk..","kkkk.."]},
+            {"x": 11, "y": 11, "frame": 2, "rows": ["w.......w"]}
+          ]
+        },
+        {
+          "name": "前爪",
+          "parts": [
+            {"x": 7, "y": 17, "shift": [0, 3], "rows": [".vvv..","vLLlv.","vlllLv","vlLlLv",".vvvv."]},
+            {"x": 19, "y": 20, "shift": [0,-3], "rows": ["..vvv.",".vlLLv","vLlllv","vLlLlv",".vvvv."]}
+          ]
+        }
+      ]
+    }
+  ]
+}
