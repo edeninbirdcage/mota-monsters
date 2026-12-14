@@ -2,7 +2,9 @@
 
 用文字或参考图，让 Codex 通过 Aseprite MCP 绘制《魔塔》风格的像素怪物。默认每帧 32×32 像素，两帧循环，每帧 300 毫秒。
 
-![铃铛飞猫双帧预览](references/example.gif)
+<img src="gallery/preview.gif" width="756" alt="28 个魔塔风格双帧造型，每排 14 个">
+
+[角色图鉴与单只下载](gallery/README.md) · [透明双帧图集](gallery/enemys.png) · [Aseprite 源文件](gallery/source) · [静态作品](gallery/stills)
 
 ## 安装
 
@@ -23,7 +25,5 @@ git clone https://github.com/edeninbirdcage/mota-monsters.git ~/.codex/skills/mo
 需要 Python 3.10 或更高版本。技能优先复用现有工具，缺少时下载 [Aseprite MCP](https://github.com/Ydarn/aseprite-mcp) 并配置独立环境。若本机没有可保存的 Aseprite，会下载[官方源码](https://github.com/aseprite/aseprite/releases/tag/v1.3.18.6)和 Skia 构建便携版。首次构建需要联网和本机 C++ 工具链。已在 Windows x64 测试。
 
 每批都会导出分层 Aseprite 文件、透明 PNG 图集、单只素材、GIF 预览和 ZIP。图集每行一只，左右两列分别为第一帧和第二帧。
-
-![四种怪物的两帧对照](references/examples-8x.png)
 
 [技能流程](SKILL.md) · [像素设计格式](references/pixel-map.md) · [示例设计](assets/example.json)
